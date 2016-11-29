@@ -3,6 +3,6 @@
 * Call to actions color: #ff4081 
 * Primary Color: #46B6AC 
 
-## Font
+## Fonts
 * Montserrat
 * Roboto
