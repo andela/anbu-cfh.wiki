@@ -1,6 +1,6 @@
 ## Colors
-* Primary Color: #64ffda
-* Tetiary color: #46B6AC
+* Primary Color: #46B6AC
+* Tetiary color: #64ffda
 * Call to actions color: #ff4081 
 
 ## Fonts
