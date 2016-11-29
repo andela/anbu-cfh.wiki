@@ -1,10 +1,8 @@
-Here are the user interface conventions adopted
-
-## colors used
+## Colors
 * Tetiary color: #64ffda 
 * Call to actions color: #ff4081 
 * Primary Color: #46B6AC 
 
-## font Used
+## Font
 * Montserrat
 * Roboto
