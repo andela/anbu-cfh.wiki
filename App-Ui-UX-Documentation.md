@@ -1,9 +1,10 @@
 Here are the user interface conventions adopted
 
-##colors used
-light green = #64ffda 
-pink = #ff4081 
-Another Green = #46B6AC 
+## colors used
+* Tetiary color: #64ffda 
+* Call to actions color: #ff4081 
+* Primary Color: #46B6AC 
 
 ## font Used
-montserrat
+* Montserrat
+* Roboto
