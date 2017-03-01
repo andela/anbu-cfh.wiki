@@ -3,7 +3,7 @@
 #### Fork the repository on your Github account.
 
 #### Clone the repository on your local machine.
-At this point, your will only be having one branch (master), create a new branch (develop) off master branch.
+At this point, you will only be having one branch (master), create a new branch (develop) off master branch.
 All your work should done on the develop branch.
 
 #### Commit messages
